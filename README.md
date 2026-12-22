@@ -2,7 +2,8 @@
 
 Two small floating widgets for Windows, built with Python and Tkinter.
 
-![The two widgets](screenshot.png)
+![alt text](image.png)
+![alt text](image-1.png)
 
 - **System monitor:** live CPU and RAM usage. A bar turns pink at 85% or above.
 - **Clock and calendar:** the time, date and current month, with today highlighted.
@@ -11,7 +12,7 @@ Both are borderless, translucent and always on top. Drag them anywhere, minimize
 
 ## Setup
 
-Needs Windows and Python 3.
+Needs Windows and Python3
 
 ```bash
 pip install -r requirements.txt
@@ -26,7 +27,3 @@ pythonw start_widgets.pyw
 ```
 
 To start them at login, press Win+R, type `shell:startup`, and put a shortcut to `start_widgets.pyw` there.
-
-## License
-
-MIT
