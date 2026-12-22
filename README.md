@@ -3,7 +3,6 @@
 Two small floating widgets for Windows, built with Python and Tkinter.
 
 ![alt text](image.png)
-![alt text](image-1.png)
 
 - **System monitor:** live CPU and RAM usage. A bar turns pink at 85% or above.
 - **Clock and calendar:** the time, date and current month, with today highlighted.
