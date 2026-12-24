@@ -1,13 +1,12 @@
 # Desktop Widgets
 
-Two small floating widgets for Windows, built with Python and Tkinter.
+Small floating widgets for Windows, built with Python and Tkinter.
 
 ![alt text](assets/image.png)
 
 - **System monitor:** live CPU and RAM usage. A bar turns pink at 85% or above.
 - **Clock and calendar:** the time, date and current month, with today highlighted.
-
-Both are borderless, translucent and always on top. Drag them anywhere, minimize with —, and close with ✕ or Esc.
+- **Weather:** current temperature, condition, feels like and humidity for Nagpur, refreshed every 10 minutes. Data by [Open-Meteo](https://open-meteo.com/).
 
 ## Setup
 
